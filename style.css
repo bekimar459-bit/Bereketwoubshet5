@@ -1,0 +1,438 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  color: #fff;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 5%;
+  background: rgba(0, 0, 0, 0.3);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  backdrop-filter: blur(5px);
+}
+
+.logo {
+  font-size: 1.5rem;
+  letter-spacing: 1px;
+  animation: slideDown 1s ease-in-out;
+  transition: color 0.3s ease, text-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.logo:hover {
+  color: #ff9900;
+  text-shadow: 2px 2px 8px rgba(255, 204, 0, 0.8);
+}
+
+nav a {
+  color: #fff;
+  margin-left: 20px;
+  text-decoration: none;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0%;
+  height: 2px;
+  background: #ffcb05;
+  transition: width 0.3s ease;
+}
+
+nav a:hover::after,
+nav a.active::after {
+  width: 100%;
+}
+
+nav a:hover {
+  color: #ffcb05;
+}
+
+
+.home-page {
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+}
+
+.hero {
+  text-align: center;
+  margin: auto;
+  padding: 5rem 2rem;
+  animation: fadeIn 1s ease-in;
+}
+
+.hero h2 {
+  font-size: 2.5rem;
+}
+
+.highlight {
+  color: #ffcb05;
+}
+
+.hero p {
+  margin: 1rem 0 2rem;
+  font-size: 1.2rem;
+}
+
+.btn {
+  background: #ffcb05;
+  color: #000;
+  padding: 0.8rem 1.5rem;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background: #fff;
+  color: #2a5298;
+  transform: scale(1.05);
+}
+
+
+.about-page {
+  background: linear-gradient(135deg, #009688, #a7d306);
+}
+
+.about {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem;
+  gap: 2rem;
+  animation: fadeIn 1s ease-in;
+}
+
+.about-img {
+  width: 350px;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 9px;
+  box-shadow: 0 0 25px rgba(255, 255, 255, 0.3);
+  transition: transform 0.3s ease, filter 0.3s ease, box-shadow 0.3s ease;
+}
+
+.about-img:hover {
+  transform: scale(1.05);
+  filter: brightness(1.2);
+  box-shadow: 0 0 20px rgba(255, 215, 0, 0.8);
+}
+
+.about-text {
+  max-width: 500px;
+}
+
+.about-text h2 {
+  transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+.about-text h2:hover {
+  color: #ff9900;
+  text-shadow: 2px 2px 5px rgba(255, 153, 0, 0.7);
+}
+
+.about-text p {
+  color: #333;
+  line-height: 1.6;
+  font-family: 'Roboto', sans-serif;
+}
+
+.about-text p span.name {
+  color: #e00f0f;
+  text-shadow: 0 0 5px #FFD700, 0 0 10px #FFD700, 0 0 15px #FFA500;
+  font-weight: bold;
+}
+
+
+.contact-page {
+  background: linear-gradient(135deg, #512da8, #311b92);
+}
+
+.contact {
+  text-align: center;
+  padding: 4rem 2rem;
+  animation: fadeIn 1s ease-in;
+}
+
+.contact-info p {
+  font-size: 1.1rem;
+  margin: 1rem 0;
+}
+
+.contact-info a {
+  color: #ffcb05;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.contact-info a:hover {
+  color: #fff;
+}
+
+
+footer {
+  text-align: center;
+  padding: 1rem 0;
+  background: rgba(0, 0, 0, 0.2);
+  margin-top: auto;
+}
+
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideDown {
+  from {
+    transform: translateY(-30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    
+    background: #111; 
+    color: #fff;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 5%;
+    
+    background: rgba(0, 0, 0, 0.3);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    backdrop-filter: blur(5px);
+}
+
+.logo {
+    font-size: 1.5rem;
+    letter-spacing: 1px;
+  
+    animation: slideDown 1s ease-in-out;
+    transition: color 0.3s ease, text-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.logo:hover {
+    color: #ff9900;
+    text-shadow: 2px 2px 8px rgba(255, 204, 0, 0.8);
+}
+
+nav a {
+    color: #fff;
+    margin-left: 20px;
+    text-decoration: none;
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0%;
+    height: 2px;
+    background: #ffcb05; 
+    transition: width 0.3s ease;
+}
+
+nav a:hover::after,
+nav a.active::after {
+    width: 100%;
+}
+
+nav a:hover,
+nav a.active {
+    color: #ffcb05;
+}
+
+
+.skills-page {
+    
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    flex-grow: 1; 
+    padding: 4rem 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.skills-section {
+    max-width: 800px;
+    width: 100%;
+    
+    animation: fadeIn 1s ease-in;
+}
+
+.skills-section h1 {
+    font-size: 3rem;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.highlight {
+    color: #ffcb05; 
+}
+
+
+.skill-box {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.skill-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(255, 204, 0, 0.3);
+}
+
+.skill-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.5rem;
+}
+
+.skill-title h3 {
+    font-size: 1.25rem;
+    font-weight: 600;
+}
+
+.skill-title span {
+    color: #ffcb05;
+    font-weight: 700;
+}
+
+.progress-bar-container {
+    height: 10px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.skill-progress {
+    height: 100%;
+    background: #ffcb05; 
+    border-radius: 5px;
+    
+    width: 0; 
+    transition: width 1.5s ease-out; 
+}
+
+
+.html-skill {
+    width: 70%;
+    
+    background: linear-gradient(90deg, #fa0d05, #ffcb05);
+}
+
+.css-skill {
+    width: 50%;
+    background: linear-gradient(90deg, #dfca0e, #1e3c72);
+}
+
+.js-skill {
+    width: 35%;
+    background: linear-gradient(90deg, #3808e6, #ffcb05);
+}
+
+
+footer {
+    text-align: center;
+    padding: 1rem 0;
+   
+    background: rgba(0, 0, 0, 0.2);
+    margin-top: auto;
+    width: 100%;
+}
+
+/
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideDown {
+    from {
+        transform: translateY(-30px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+@media (max-width: 768px) {
+    
+    .skills-page {
+        padding: 2rem 1rem;
+    }
+
+    
+    .skills-section h1 {
+        font-size: 2rem;
+    }
+
+    
+    .skill-box {
+        width: 100%;
+    }
+}
